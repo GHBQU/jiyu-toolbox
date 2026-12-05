@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=极域工具箱
+Name[zh_CN]=极域工具箱
+GenericName=极域课堂维护工具
+Comment=一键解除断网/键盘限制、广播半屏、结束 Student 进程
+Exec=/home/Huawei/Documents/deepseek-harness/default-workspace/jiyu-toolbox/run.sh
+Icon=/home/Huawei/Documents/deepseek-harness/default-workspace/jiyu-toolbox/assets/jiyu-toolbox.svg
+Terminal=false
+Categories=Utility;
+Keywords=jiyu;mythware;classroom;toolbox;极域;
+StartupNotify=true
+StartupWMClass=jiyu-toolbox
