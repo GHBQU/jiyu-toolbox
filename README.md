@@ -1,5 +1,8 @@
 # 极域工具箱 v1.1
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 面向 **UOS Desktop 20 E / aarch64 / Deepin + KWin（Wayland）** 的极域课堂环境维护工具。
 基于 Python 3 + PyQt5，四个按钮对应四项操作，操作结果会写入运行日志。
 
@@ -134,3 +137,8 @@ QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -v
 - **强制杀进程**使用 `kill -9`，未保存内容会丢失；只在 Student 卡死或残留时使用。
 - `rmmod cms_nf` 在模块正被使用时可能失败，终端会显示具体错误。
 - sudo 密码在系统终端中输入，工具箱本身不读取、不保存密码。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 许可协议（SPDX: `LicenseRef-MITNC-1.0`）。
+
